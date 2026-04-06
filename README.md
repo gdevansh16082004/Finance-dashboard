@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📊 Finance Dashboard
 
-## Getting Started
+A modern, highly interactive, and responsive financial dashboard built with Next.js. This application demonstrates advanced frontend concepts including global state management, role-based access control (RBAC), data persistence, and dynamic data visualization.
 
-First, run the development server:
+## ✨ Key Features
 
+* **Role-Based Access Control (RBAC):** Simulated user roles via a top navigation dropdown.
+  * **Viewers:** Can analyze data, view charts, and export reports.
+  * **Admins:** Gain full CRUD access to Add, Edit, and Delete transactions.
+* **Dynamic Visualizations:** Interactive charts built with Recharts that recalculate in real-time.
+  * *Balance Trend:* A chronological line chart calculating cumulative balance over time.
+  * *Spending Breakdown:* A dynamic pie chart categorizing expenses.
+* **Advanced State Management:** Powered by Zustand. Completely eliminates prop-drilling, keeping the UI perfectly synced with the data layer while optimizing re-renders.
+* **Data Persistence:** Utilizes Zustand's local storage middleware to ensure user transaction data survives page refreshes.
+* **Asynchronous Operations:** Simulates real-world API latency with asynchronous state updates and disabled loading UI states during data mutation.
+* **Smart Filtering:** Instantly filter the transaction data table by Text Search, Category, or Type (Income/Expense).
+* **Export to CSV:** One-click client-side data export of the currently filtered transaction view.
+* **Modern UX/UI:** * Native Dark/Light mode toggle
+  * Toast notifications via Sonner
+  * Graceful empty states for charts and tables
+  * Fully responsive mobile-first design using Tailwind CSS
+
+## 🛠️ Tech Stack
+
+* **Framework:** Next.js 15 (React 19)
+* **Styling:** Tailwind CSS
+* **UI Component Library:** shadcn/ui
+* **Global State:** Zustand
+* **Data Visualization:** Recharts
+* **Icons:** Lucide React
+
+## 🚀 Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+Make sure you have Node.js installed (v18 or higher recommended).
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone [https://github.com/gdevansh16082004/Finance-dashboard](https://github.com/gdevansh16082004/Finance-dashboard)
