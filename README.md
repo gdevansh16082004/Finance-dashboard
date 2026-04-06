@@ -40,4 +40,4 @@ Make sure you have Node.js installed (v18 or higher recommended).
 
 1. Clone the repository:
 ```bash
-git clone [https://github.com/gdevansh16082004/Finance-dashboard.git](https://github.com/gdevansh16082004/Finance-dashboard.git)
+git clone https://github.com/gdevansh16082004/Finance-dashboard.git
